@@ -11,25 +11,25 @@ public class menurepitition {
 
     public static void main(String[] args){
         do {
-        int userinput = getIntInput("Hello! Type 1 for a greet, Type 2 for the current date, Type 3 for a fun fact, and Type 4 to exit!: " );
-
-        if (userinput == 1) {
-            System.out.println("Hello, nice to meet you!");
+            int userinput = getIntInput("Hello! Type 1 for a greet, Type 2 for the current date, Type 3 for a fun fact, and Type 4 to exit!: " );
+            // Gets input
+            switch (userinput) {
+                case 1 -> // greeting
+                    System.out.println("Hello, nice to meet you!");
+                case 2 -> {
+                    // time
+                    LocalDate currenttime = LocalDate.now(); // Creates the time variable
+                    System.out.println("The current time is: " + currenttime);
+                }
+                case 3 -> // fun fact
+                    System.out.println("Did you know cucumbers are green?");
+                case 4 -> {
+                    System.out.println("Exiting...");
+                    break;
+                }
+                default -> {
+                }
             }
-        else if (userinput == 2){
-            LocalDate currenttime = LocalDate.now(); // Create a date object
-            System.out.println("The current time is: " + currenttime);
-            }
-
-        else if (userinput == 3){
-            System.out.println("Did you know cucumbers are green?");
-        }
-
-        else if (userinput == 4){
-            System.out.println("Exiting...");
-            break;
-            }
-        } 
-        while (true);
+        } while (true);
     }
 }
