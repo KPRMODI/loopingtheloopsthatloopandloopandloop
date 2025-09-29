@@ -17,9 +17,9 @@ public class rightalignedstairs {
         char Character = getInput("Enter a character: ").charAt(0); // Char input
         int Levels = getIntInput("Enter the number of levels you want: "); // Levels input
 
-        for (int i = 1; i <= Levels; i++) { // When i is less than levels than increment by 1 and go to the next for loop
+        for (int i = 1; i <= Levels; i++) { // When i is less than levels then increment by 1 and go to the next for loop
             
-            for (int spaces = Levels; spaces >= i; spaces--) { // Spaces is levels, and whenever it is greated than i it will print a space and decrement by 1.
+            for (int spaces = Levels; spaces >= i; spaces--) { // Spaces is levels, and whenever it is greater than i it will print a space and decrement by 1.
                 System.out.print(" "); // Prints space
             }
 
